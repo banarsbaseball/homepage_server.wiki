@@ -29,7 +29,7 @@
 
 ![image](https://user-images.githubusercontent.com/115715953/221400193-ef414fc5-8f3b-4125-8edd-2bbb4c280256.png)
 
-- server下で以下コマンドを実行してdockerのイメージを生成、コンテナを起動する
+- docker下で以下コマンドを実行してdockerのイメージを生成、コンテナを起動する
 
 `docker compose up -d`
 
