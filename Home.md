@@ -1,3 +1,12 @@
+# プロジェクト管理
+
+- タスク管理
+
+[JIRA](https://banarsbaseball.atlassian.net/jira/software/c/projects/BHPS/boards/2)で管理する
+
+- ドキュメント管理
+
+
 # 開発環境構築
 
 - Docker Desktop for windowsをインストール
