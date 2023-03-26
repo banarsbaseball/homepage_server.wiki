@@ -66,7 +66,7 @@ Dev Containerに入る
 ![image](https://user-images.githubusercontent.com/115715953/221400848-bd0f0ae6-26eb-4c6e-ac99-b9668d608d94.png)
 
 
-app下のまま、以下のコマンドでビルド
+build.gradleファイルが存在するフォルダに移動し、以下のコマンドでビルド
 
 `sh gradlew build`
 
@@ -89,3 +89,11 @@ app下のまま、以下のコマンドでビルド
 `http://localhost:8080/user/getUser`をたたくと、メソッドが実行され、このメソッドはuserテーブルのレコードを全て返すように実装しているので、userテーブルの内容が全て表示される
 
 ![image](https://user-images.githubusercontent.com/115715953/221399777-f02a36a0-32ce-4248-ab54-d23946e81c29.png)
+
+アプリを起動した状態で、`http://localhost:8080/swagger-ui/index.html`にアクセスすると、SwaggerからAPI定義を確認できる
+
+![image](https://user-images.githubusercontent.com/112244971/227753478-4e2df549-8534-42e9-8527-d73ac99b5f41.png)
+
+`Try it out`からAPIを実行できるので、テストはSwaggerを使って行う
+
+![image](https://user-images.githubusercontent.com/112244971/227753486-49101af0-de63-4529-ba96-c6370c5193bf.png)
