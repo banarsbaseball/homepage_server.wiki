@@ -60,25 +60,25 @@ Dev Containerに入る
 
 ![image](https://user-images.githubusercontent.com/115715953/221400758-cf3ee1f0-cb84-4fe3-b02c-1b958130d2f5.png)
 
-入ると、左下の緑に`Dev Container`と表示され、デフォルトでappディレクトリ下に入るようになっている（pwdで確認してみると良い）
+- 入ると、左下の緑に`Dev Container`と表示され、デフォルトでappディレクトリ下に入るようになっている（pwdで確認してみると良い）
 
 ![image](https://user-images.githubusercontent.com/115715953/221400839-33f843cd-eb67-4e01-b462-ed48ed2f099d.png)
 ![image](https://user-images.githubusercontent.com/115715953/221400848-bd0f0ae6-26eb-4c6e-ac99-b9668d608d94.png)
 
 
-build.gradleファイルが存在するフォルダに移動し、以下のコマンドでビルド
+- build.gradleファイルが存在するフォルダに移動し、以下のコマンドでビルド
 
 `sh gradlew build`
 
 ![image](https://user-images.githubusercontent.com/115715953/221399518-7d1b657c-37a8-437d-8fc8-1c74254a73de.png)
 
-ビルドが通ったら、以下のコマンドで起動
+- ビルドが通ったら、以下のコマンドで起動
 
 `java -jar build/libs/sample-0.0.1-SNAPSHOT.jar`
 
 ![image](https://user-images.githubusercontent.com/115715953/221399501-d1c85314-2b58-4995-be89-5821411c4327.png)
 
-アプリが起動すると、ポート8080番が使用される
+- アプリが起動すると、ポート8080番が使用される
 
 `http://localhost:8080/XXXX`
 
@@ -86,14 +86,14 @@ build.gradleファイルが存在するフォルダに移動し、以下のコ�
 
 例）UserControllerに@RequestMapping("user/getUser")を付与したメソッドを実装してあるので、
 
-`http://localhost:8080/user/getUser`をたたくと、メソッドが実行され、このメソッドはuserテーブルのレコードを全て返すように実装しているので、userテーブルの内容が全て表示される
+- `http://localhost:8080/user/getUser`をたたくと、メソッドが実行され、このメソッドはuserテーブルのレコードを全て返すように実装しているので、userテーブルの内容が全て表示される
 
 ![image](https://user-images.githubusercontent.com/115715953/221399777-f02a36a0-32ce-4248-ab54-d23946e81c29.png)
 
-アプリを起動した状態で、`http://localhost:8080/swagger-ui/index.html`にアクセスすると、SwaggerからAPI定義を確認できる
+- アプリを起動した状態で、`http://localhost:8080/swagger-ui/index.html`にアクセスすると、SwaggerからAPI定義を確認できる
 
 ![image](https://user-images.githubusercontent.com/112244971/227753478-4e2df549-8534-42e9-8527-d73ac99b5f41.png)
 
-`Try it out`からAPIを実行できるので、テストはSwaggerを使って行う
+- `Try it out`からAPIを実行できるので、テストはSwaggerを使って行う
 
 ![image](https://user-images.githubusercontent.com/112244971/227753486-49101af0-de63-4529-ba96-c6370c5193bf.png)
