@@ -1,13 +1,18 @@
 # プロジェクト管理
 
+<details>
+
 - タスク管理
 
 [JIRA](https://banarsbaseball.atlassian.net/jira/software/c/projects/BHPS/boards/2)で管理する
 
 - ドキュメント管理
 
+</details>
 
 # 開発環境構築
+
+<details>
 
 - Docker Desktop for windowsをインストール
 - vscodeをインストール
@@ -48,8 +53,12 @@
 
 - 開かない場合は3分くらい待ってからリトライすると開くかも（dockerが起動してから開けるようになるまで少し時間がかかるっぽい）
 
+</details>
 
 # アプリ起動方法
+
+<details>
+
 Dev Containerに入る
 
 - 左下の緑のボタンを押下する
@@ -97,3 +106,5 @@ Dev Containerに入る
 - `Try it out`からAPIを実行できるので、テストはSwaggerを使って行う
 
 ![image](https://user-images.githubusercontent.com/112244971/227753486-49101af0-de63-4529-ba96-c6370c5193bf.png)
+
+</details>
